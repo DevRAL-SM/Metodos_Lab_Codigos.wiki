@@ -6,19 +6,19 @@ Trabajo en clase:
 
 - Para el método de Bisección:
 
-![Resultado Bisección](assets/Semana_5/biseccion.png)
+![Resultado Bisección](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_5/biseccion.png)
 
 - Para el método de Newton-Raphson:
 
-![Resultado Newton-Raphson](assets/Semana_5/newtonraphson.png)
+![Resultado Newton-Raphson](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_5/newtonraphson.png)
 
 - Para el método de la Secante:
 
-![Resultado Secante](assets/Semana_5/secante.png)
+![Resultado Secante](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_5/secante.png)
 
 - La comparación de los métodos:
 
-![Comparación](assets/Semana_5/comparacion.png)
+![Comparación](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_5/comparacion.png)
 
 Conclusión: En cuanto a número de iteraciones, el método de Newton-Raphson converge más rápido con 10 iteraciones, siguiéndole el método de la Secante con 26, mientras que en el de Bisección no existe un cambio de signo que permita hallar una raíz en dicho intervalo.
 
