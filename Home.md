@@ -11,7 +11,7 @@ Los contenidos se encuentran organizados según la semana que se dejó la tarea,
 ## 🏷 Índice:
 ***
 
-* 📌 Semana 2
+* 📌 [Semana 2](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/wiki/Semana-2)
 * 📌 Semana 3
 * 📌 Semana 5
 * 📌 Semana 7
