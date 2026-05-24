@@ -1,18 +1,18 @@
 
 ***
 
-# Wiki del Laboratorio de Métodos Numéricos L14
+# 📚 Wiki del Laboratorio de Métodos Numéricos L14
 
 ***
-Sea bienvenido, el propósito de esta Wiki es la de explicar de forma detallada los resultados obtenidos después de la ejecución cada código dependiendo del contexto de la tarea a realizar, así mismo, responder las preguntas que surgen al evaluar los métodos numéricos utilizados en un entorno de codificación.
+Sea bienvenido, el propósito de esta Wiki es la de explicar de forma detallada los resultados obtenidos después de la ejecución cada código dependiendo del contexto de la tarea a realizar, así mismo, responder las preguntas que surgen al evaluar los métodos numéricos utilizados en un entorno de codificación. 🖥
 
-Los contenidos se encuentran organizados según la semana que se dejó la tarea, para ello se hará uso del índice ubicado debajo de este párrafo.
+Los contenidos se encuentran organizados según la semana que se dejó la tarea, para ello se hará uso del índice ubicado debajo de este párrafo. 💯
 
-## Índice:
+## 🏷 Índice:
 ***
 
-* Semana 2
-* Semana 3
-* Semana 5
-* Semana 7
-* Semana 8
+* 📌 Semana 2
+* 📌 Semana 3
+* 📌 Semana 5
+* 📌 Semana 7
+* 📌 Semana 8
