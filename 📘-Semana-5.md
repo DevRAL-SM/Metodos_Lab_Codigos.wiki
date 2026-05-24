@@ -1,5 +1,7 @@
 # RESULTADOS DE LOS CÓDIGOS
 
+La ejecución de este código en Matlab ([Raices](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/matlab/metodos_numericos_raices.m)), nos da los siguientes resultados
+
 ## RAICES DE ECUACIONES
 
 Trabajo en clase:
