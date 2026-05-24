@@ -64,7 +64,7 @@ Estimamos que la primera raíz se encuentra entre t = 6 ms y t = 8 ms, mientras 
 
 ![resultados_raiz1](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_8/MB_resultados_raiz1.png)
 
-Después de 12 iteraciones calculamos en qué punto se realizó el primer cruce por cero, con el método anterior descubrimos que el voltaje decreció desde t = 4.0 ms y siguió decreciendo en t = 8.0 ms.
+Después de 12 iteraciones calculamos en qué punto se realizó el primer cruce por cero, con el método anterior inferimos que el voltaje decreció desde t = 4.0 ms y siguió decreciendo en t = 8.0 ms.
 
 ![grafica_raiz1](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_8/MB_raiz1.png)
 
@@ -73,6 +73,6 @@ Después de 12 iteraciones calculamos en qué punto se realizó el primer cruce 
 
 ![resultados_raiz2](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_8/MB_resultados_raiz2.png)
 
-En algún punto después de t = 8.0 ms el voltaje empezó elevarse puesto que vuelve a pasar por cero y siguió hasta t = 12.0 ms.
+Con estos resultados deducimos que en algún punto después de t = 8.0 ms el voltaje empezó elevarse puesto que vuelve a pasar por cero y siguió hasta t = 12.0 ms.
 
 ![grafica_raiz2](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_8/MB_raiz2.png)
