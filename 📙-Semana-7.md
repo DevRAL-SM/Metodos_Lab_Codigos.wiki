@@ -1,6 +1,6 @@
 # Ejecución del código
 
-1. El código cargara los datos del Excel ubicados en la carpeta assets/raw/
+1. El [código](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/python/tarea_semana_8.py) cargara los datos del Excel ubicados en la carpeta assets/raw/
 
 2. Con los datos cargados pedirá seleccionar entre 3 opciones
 
