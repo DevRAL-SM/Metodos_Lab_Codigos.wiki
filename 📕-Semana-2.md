@@ -1,5 +1,6 @@
 # Ejecución del Código
 ## C++ - Inserción de datos manualmente
+Para implementar estos métodos numéricos haremos uso de los códigos: [Lagrange](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/cpp/Lagrange.cpp) y [Newton](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/cpp/diferencias_divididas.cpp)
 ### Interpolación de Lagrange
 * Insertamos los datos del excel en la terminal e Interpolamos para x = 3.5:
 
@@ -24,7 +25,7 @@
 ***
 
 ## Python
-El propósito de este nuevo código es automatizar la lectura de los datos y generar una gráfica directamente.
+El propósito de este nuevo código en Python ([Interpolación en python](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/python/Interpolacion_Lagrange_Newton.py)) es automatizar la lectura de los datos y generar una gráfica directamente.
 ### Interpolación para x = 0.32
 * Ejecutado el código observamos que los métodos Lagrange y Newton dan el mismo resultado, por lo que comparten el mismo error si lo comparamos al evaluarlo con la función original:
 
