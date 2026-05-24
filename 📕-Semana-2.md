@@ -9,12 +9,33 @@
 
 ![excel_Lagrange](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_2/image4.png)
 
+![excel_grafica](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_2/excel_grafica.png)
+
 ### Interpolación de Newton
 
 * De la misma forma que en el primer caso ingresamos los datos e Interpolamos para x = 3.5:
 
 ![Inter_Newton](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_2/image1.png)
 
-* Igualmente nos genera un Archivo Excel para poder graficar:
+* Igualmente nos genera un Archivo Excel para poder graficar y como es de esperar la gráfica es la misma:
 
 ![excel_Newton](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_2/image3.png)
+
+***
+
+## Python
+El propósito de este nuevo código es automatizar la lectura de los datos y generar una gráfica directamente.
+### Interpolación para x = 0.32
+* Ejecutado el código observamos que los métodos Lagrange y Newton dan el mismo resultado, por lo que comparten el mismo error si lo comparamos al evaluarlo con la función original:
+
+![interpolación_python](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_2/interpolacion_python.png)
+
+### Gráfico Lagrange y Newton
+* En primera instancia podemos deducir que la función generada por ambos métodos es el mismo, esto es correcto puesto que ambos son caminos distintos para crear el mismo polinomio de interpolación:
+
+![comparacion_metodos](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/data/processed/1_comparacion_metodos.png)
+
+### Interpolación vs Función Real
+* Pese a compartir los mismos puntos observamos que ambas funciones difieren demasiado, para poder tener una mayor precisión sería adecuado aumentar más los puntos a interpolar, sin embargo, al pasar cierto limite se presenta el Fenómeno de Runge:
+
+![comparacion_funcion_real](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/data/processed/2_fenomeno_runge.png)
