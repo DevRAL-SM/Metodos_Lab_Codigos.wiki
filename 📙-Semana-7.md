@@ -12,7 +12,7 @@ Tablas generadas al ejecutar el código:
 
 ![DFC_2D](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_7/DFC_segunda_derivada.png)
 
-De la tabla podemos deducir que a medida que el h aumenta el error para ambos números de dígitos es igual hasta el punto en el que error llega aproximarse a una micra para 6 dígitos, aunque claramente observamos que para 8 dígitos el resultado es distinto. Sin embargo, si seguimos reduciendo el valor de h observamos como el error se ira incrementado, esto por la arquitectura de punto flotante de las computadoras modernas al restar números muy cercanos entre sí.
+De las tablas podemos deducir que a medida que el h aumenta el error para ambos números de dígitos es igual hasta el punto en el que error llega aproximarse a una micra para 6 dígitos, aunque claramente observamos que para 8 dígitos el resultado es distinto. Sin embargo, si seguimos reduciendo el valor de h observamos como el error se ira incrementado, esto por la arquitectura de punto flotante de las computadoras modernas al restar números muy cercanos entre sí.
 
 ***
 
