@@ -4,7 +4,7 @@
 # 📚 Wiki del Laboratorio de Métodos Numéricos
 
 
-Sea bienvenido, el propósito de esta Wiki es la de explicar de forma detallada los resultados obtenidos después de la ejecución cada código dependiendo del contexto de la tarea a realizar, así mismo, responder las preguntas que surgen al evaluar los métodos numéricos utilizados en un entorno de codificación. 🖥
+Sea bienvenido, el propósito de esta Wiki es la de explicar de forma detallada los resultados obtenidos después de la ejecución de cada código dependiendo del contexto de la tarea a realizar, así mismo, responder las preguntas que surgen al evaluar los métodos numéricos utilizados en un entorno de codificación. 🖥
 
 Los contenidos se encuentran organizados según la semana que se dejó la tarea, para ello se hará uso del índice ubicado debajo de este párrafo. 💯
 
