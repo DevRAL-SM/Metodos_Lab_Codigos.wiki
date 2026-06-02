@@ -3,12 +3,12 @@ Cargamos el código en Matlab [integración_númerica](https://github.com/DevRAL
 ## Cálculo del valor real para la comparación
 * Dado que la relación entre la Presión y el Volumen esta dada por la Ley de Boyle, suponiendo T° constante: **P(V) = C / V**, nuestro deber es hallar la constante C para obtener el valor real con el cual comparar los métodos obtenidos, para ello haremos uso de la regresión lineal sobre los mismos datos obtenidos del sensor:
 
-![regresion_lineal](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/matlab/regresion_lineal.png)
+![regresion_lineal](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_10/regresion_lineal.png)
 
 ## Integración Numérica e interpretación de resultados
 * La tabla obtenida luego de ejecutar el código es esta:
 
-![tabla](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/matlab/tabla_comparacion_integracion.png)
+![tabla](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/blob/main/assets/Semana_10/tabla_comparacion_integracion.png)
 
 ¿Cómo afecta el ruido de los datos experimentales a los métodos de orden superior a comparación con el trapecio?
 
