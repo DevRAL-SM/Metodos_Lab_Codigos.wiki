@@ -15,5 +15,6 @@ Los contenidos se encuentran organizados según la semana que se dejó la tarea,
 * 📌 [Semana 5](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/wiki/%F0%9F%93%98-Semana-5)
 * 📌 [Semana 7](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/wiki/%F0%9F%93%99-Semana-7)
 * 📌 [Semana 8](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/wiki/%F0%9F%93%92-Semana-8)
+* 📌 [Semana 10](https://github.com/DevRAL-SM/Metodos_Lab_Codigos/wiki/%F0%9F%93%95Semana-10)
 
 Espero que la estructura de este índice permita una navegación más fluida e interactiva en esta plataforma. ✨
